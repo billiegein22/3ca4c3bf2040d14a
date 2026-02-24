@@ -1,0 +1,9 @@
+Video URL:
+https://billiegein22.github.io/player/?list=https://raw.githubusercontent.com/billiegein22/3ca4c3bf2040d14a/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://billiegein22.github.io/player/?list=https://raw.githubusercontent.com/billiegein22/3ca4c3bf2040d14a/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Forced]): https://user-images.lasyhost.tech/subtitles/449aa8c04c8f6c6f9b4c4cd113971cce.ass
+  - eng (English [Full]): https://user-images.lasyhost.tech/subtitles/6ad7a8951c21783b82637c4596f84c0f.ass
